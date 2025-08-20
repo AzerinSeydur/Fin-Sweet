@@ -1,0 +1,38 @@
+
+.banner{
+    background: rgba(28, 30, 83, 1);
+    padding: 126px 0px;
+}
+.banner h1{
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 54px;
+    font-family: "Poppins", sans-serif;
+    line-height: 74x;
+}
+.banner p{
+    color: hwb(0 90% 8% / 0.701);
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+   
+}
+.banner .icon-button{
+    color: white;
+    text-decoration: none;
+    position: relative;
+    margin-left: 40px;
+
+}
+.banner .icon-button .icon{
+    position: absolute;
+    top: 6px;
+    left: 90px;
+    opacity: 0;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.banner .icon-button:hover .icon{
+    opacity: 1;
+    left: 100;
+}
